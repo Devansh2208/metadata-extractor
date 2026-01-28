@@ -1,0 +1,6 @@
+pillow
+mutagen
+pypdf
+pytest
+pytest-benchmark
+python-magic
