@@ -1,0 +1,55 @@
+[
+  {
+    "metadata": {
+      "size_bytes": 133942,
+      "sha256_prefix": "90b76d08ac045682e21b7aea618876b5d7458cfcd64d6fa144efb610272ed30f",
+      "detected_type": "image",
+      "width": 796,
+      "height": 782,
+      "format": "JPEG",
+      "status": "ok"
+    },
+    "flags": [
+      "possible_duplicate_document",
+      "jpeg_without_exif",
+      "non_camera_image",
+      "metadata_low_confidence",
+      "file_type_mismatch",
+      "exif_stripped_or_missing"
+    ],
+    "file_path": "tests\\fixtures\\sample.jpg"
+  },
+  {
+    "metadata": {
+      "size_bytes": 107612,
+      "sha256_prefix": "7e915f4eb431c87d66bafcf1574c7668af28b64ce7e248e187c1769e4b9751a8",
+      "detected_type": "pdf",
+      "pages": 31,
+      "title": null,
+      "author": null,
+      "status": "ok"
+    },
+    "flags": [
+      "file_type_mismatch",
+      "possible_duplicate_document"
+    ],
+    "file_path": "tests\\fixtures\\sample.pdf"
+  },
+  {
+    "metadata": {
+      "size_bytes": 437313,
+      "sha256_prefix": "c189a4434646fabde64358cc10a1689d2735d0b2632921c547b0a040c9147c53",
+      "detected_type": "image",
+      "width": 796,
+      "height": 782,
+      "format": "PNG",
+      "status": "ok"
+    },
+    "flags": [
+      "file_type_mismatch",
+      "possible_duplicate_document",
+      "non_camera_image"
+    ],
+    "file_path": "tests\\fixtures\\sample.png"
+  }
+]
